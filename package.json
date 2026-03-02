@@ -1,0 +1,10 @@
+{
+  "name": "chainlink-price-oracle",
+  "version": "1.0.0",
+  "description": "Secure oracle consumption for DeFi",
+  "dependencies": {
+    "@chainlink/contracts": "^0.8.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.0.0"
+  }
+}
